@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1,
+    "category": "Time + Obligation",
+    "hindi": "मुझे आज स्कूल जाना है।",
+    "english": "I have to go to school today.",
+    "tested_phenomena": "Time expression (आज/today) + modal obligation (जाना है/have to go)"
+  },
+  {
+    "id": 2,
+    "category": "Time + Continuous",
+    "hindi": "मैं आज स्कूल जा रहा हूँ।",
+    "english": "I am going to school today.",
+    "tested_phenomena": "Time expression (आज/today) + present continuous tense (जा रहा हूँ/am going)"
+  },
+  {
+    "id": 3,
+    "category": "Time + Past",
+    "hindi": "कल वह बाज़ार गया था।",
+    "english": "He went to the market yesterday.",
+    "tested_phenomena": "Temporal polysemy (कल = yesterday/tomorrow) disambiguated by past verb (गया था)"
+  },
+  {
+    "id": 4,
+    "category": "Time + Future",
+    "hindi": "हम कल दिल्ली जाएँगे।",
+    "english": "We will go to Delhi tomorrow.",
+    "tested_phenomena": "Future tense (जाएँगे/will go) + tomorrow"
+  },
+  {
+    "id": 5,
+    "category": "Negation",
+    "hindi": "मैं झूठ नहीं बोलता हूँ।",
+    "english": "I do not tell a lie.",
+    "tested_phenomena": "Simple present negation (नहीं बोलता हूँ/do not tell)"
+  },
+  {
+    "id": 6,
+    "category": "Negation + Past",
+    "hindi": "उसने मुझे सच नहीं बताया।",
+    "english": "He did not tell me the truth.",
+    "tested_phenomena": "Past negation (नहीं बताया/did not tell)"
+  },
+  {
+    "id": 7,
+    "category": "Question + Modal",
+    "hindi": "क्या आप मेरी मदद कर सकते हैं?",
+    "english": "Can you help me?",
+    "tested_phenomena": "Interrogative + modal capability (कर सकते हैं/can you)"
+  },
+  {
+    "id": 8,
+    "category": "Question + Time",
+    "hindi": "आप आज क्या कर रहे हैं?",
+    "english": "What are you doing today?",
+    "tested_phenomena": "Open-ended question + time word + present continuous"
+  },
+  {
+    "id": 9,
+    "category": "Modal (Should)",
+    "hindi": "हमें बड़ों का आदर करना चाहिए।",
+    "english": "We should respect elders.",
+    "tested_phenomena": "Moral obligation modal (चाहिए/should)"
+  },
+  {
+    "id": 10,
+    "category": "Modal (Must)",
+    "hindi": "आपको नियमों का पालन अवश्य करना चाहिए।",
+    "english": "You must obey the rules.",
+    "tested_phenomena": "Strict obligation (अवश्य/must)"
+  },
+  {
+    "id": 11,
+    "category": "Pronoun (Plural)",
+    "hindi": "हम प्रतिदिन योग का अभ्यास करते हैं।",
+    "english": "We practice yoga every day.",
+    "tested_phenomena": "First-person plural pronoun (हम/we) + polysemous noun (योग)"
+  },
+  {
+    "id": 12,
+    "category": "Pronoun (Feminine)",
+    "hindi": "वह एक कुशल डॉक्टर है।",
+    "english": "She is a skilled doctor.",
+    "tested_phenomena": "Gender-neutral pronoun (वह) with gendered English pronoun (she)"
+  },
+  {
+    "id": 13,
+    "category": "Present Perfect",
+    "hindi": "मैंने अपना गृहकार्य पूरा कर लिया है।",
+    "english": "I have completed my homework.",
+    "tested_phenomena": "Present perfect compound verb (पूरा कर लिया है/have completed)"
+  },
+  {
+    "id": 14,
+    "category": "Past Continuous",
+    "hindi": "बच्चे मैदान में फुटबॉल खेल रहे थे।",
+    "english": "Children were playing football in the field.",
+    "tested_phenomena": "Past continuous tense (खेल रहे थे/were playing)"
+  },
+  {
+    "id": 15,
+    "category": "Future Continuous",
+    "hindi": "वह इस समय पढ़ रही होगी।",
+    "english": "She will be studying at this time.",
+    "tested_phenomena": "Future continuous assumption (पढ़ रही होगी/will be studying)"
+  },
+  {
+    "id": 16,
+    "category": "Daily Conversation",
+    "hindi": "शुभ प्रभात, आपका दिन कैसा बीत रहा है?",
+    "english": "Good morning, how is your day going?",
+    "tested_phenomena": "Greeting formula + colloquial inquiry"
+  },
+  {
+    "id": 17,
+    "category": "Daily Conversation",
+    "hindi": "कृपया एक गिलास पानी ला दीजिए।",
+    "english": "Please bring a glass of water.",
+    "tested_phenomena": "Imperative polite request (ला दीजिए/please bring)"
+  },
+  {
+    "id": 18,
+    "category": "Conditional / Long",
+    "hindi": "यदि आप कठिन परिश्रम करेंगे, तो आप परीक्षा में सफल होंगे।",
+    "english": "If you work hard, you will succeed in the exam.",
+    "tested_phenomena": "Complex conditional clause (यदि ... तो / if ... then)"
+  },
+  {
+    "id": 19,
+    "category": "General Truth",
+    "hindi": "सूरज पूर्व से निकलता है और पश्चिम में डूबता है।",
+    "english": "The sun rises in the east and sets in the west.",
+    "tested_phenomena": "Universal truth + coordinate conjunction (और/and)"
+  },
+  {
+    "id": 20,
+    "category": "Technology",
+    "hindi": "आर्टिफिशियल इंटेलिजेंस हमारे काम करने के तरीके को बदल रहा है।",
+    "english": "Artificial intelligence is changing the way we work.",
+    "tested_phenomena": "Modern loan words + clause structure"
+  },
+  {
+    "id": 21,
+    "category": "Time Expression",
+    "hindi": "मैं अभी घर पहुँच रहा हूँ।",
+    "english": "I am reaching home right now.",
+    "tested_phenomena": "Immediate temporal adverb (अभी/right now)"
+  },
+  {
+    "id": 22,
+    "category": "Observed Case 1",
+    "hindi": "मुझे आज स्कूल जाना है।",
+    "english": "I have to go to school today.",
+    "tested_phenomena": "Exact user Case 1 test sentence"
+  },
+  {
+    "id": 23,
+    "category": "Observed Case 2",
+    "hindi": "मैं आज स्कूल जा रहा हूँ।",
+    "english": "I am going to school today.",
+    "tested_phenomena": "Exact user Case 2 test sentence"
+  }
+]
+

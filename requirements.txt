@@ -1,0 +1,12 @@
+# Academic Project: Offline Neural Machine Translation (Hindi <-> English)
+# Python Runtime: 3.13.1
+# Note: PyTorch (torch 2.14.0+cpu) is already installed in the system environment.
+
+torch>=2.14.0
+transformers>=4.45.0
+sentencepiece>=0.2.1
+sacremoses>=0.2.0
+sacrebleu>=2.4.0
+pytest>=8.0.0
+pyperclip>=1.9.0
+

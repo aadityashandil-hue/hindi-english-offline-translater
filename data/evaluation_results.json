@@ -1,0 +1,979 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-19 22:12:03",
+    "dataset_file": "D:\\YATIN FOLDER\\data\\test_reference.json",
+    "total_pairs": 54,
+    "framework": "MarianMT / Hugging Face Transformers",
+    "metrics_engine": "SacreBLEU",
+    "models": {
+      "hi-en": "Helsinki-NLP/opus-mt-hi-en (local)",
+      "en-hi": "Helsinki-NLP/opus-mt-en-hi (local)"
+    },
+    "device": "cpu",
+    "offline_mode": true
+  },
+  "hindi_to_english": {
+    "bleu_score": 47.28,
+    "chrf_score": 64.98,
+    "average_latency_seconds": 0.2326,
+    "total_inference_time_seconds": 12.56,
+    "category_breakdown": {
+      "General conversation": {
+        "count": 7,
+        "bleu": 56.86,
+        "chrf": 64.69
+      },
+      "Daily life": {
+        "count": 7,
+        "bleu": 52.96,
+        "chrf": 65.43
+      },
+      "Education": {
+        "count": 7,
+        "bleu": 32.53,
+        "chrf": 59.35
+      },
+      "Technology": {
+        "count": 7,
+        "bleu": 31.38,
+        "chrf": 55.28
+      },
+      "Robotics": {
+        "count": 7,
+        "bleu": 37.1,
+        "chrf": 64.98
+      },
+      "Science": {
+        "count": 7,
+        "bleu": 43.21,
+        "chrf": 63.3
+      },
+      "Travel": {
+        "count": 6,
+        "bleu": 69.57,
+        "chrf": 80.36
+      },
+      "Common questions": {
+        "count": 6,
+        "bleu": 51.15,
+        "chrf": 70.56
+      }
+    },
+    "samples": [
+      {
+        "id": 1,
+        "category": "General conversation",
+        "source": "नमस्ते, आप आज कैसे हैं?",
+        "reference": "Hello, how are you today?",
+        "hypothesis": "Hello, how are you today?",
+        "latency_seconds": 0.2298
+      },
+      {
+        "id": 2,
+        "category": "General conversation",
+        "source": "आपसे मिलकर बहुत खुशी हुई।",
+        "reference": "It was very nice to meet you.",
+        "hypothesis": "Nice to meet you.",
+        "latency_seconds": 0.2043
+      },
+      {
+        "id": 3,
+        "category": "General conversation",
+        "source": "कृपया मेरी सहायता करें।",
+        "reference": "Please help me.",
+        "hypothesis": "Please help me.",
+        "latency_seconds": 0.144
+      },
+      {
+        "id": 4,
+        "category": "General conversation",
+        "source": "आपका बहुत-बहुत धन्यवाद।",
+        "reference": "Thank you very much.",
+        "hypothesis": "Thank you very much.",
+        "latency_seconds": 0.1836
+      },
+      {
+        "id": 5,
+        "category": "General conversation",
+        "source": "हम कल फिर मिलेंगे।",
+        "reference": "We will meet again tomorrow.",
+        "hypothesis": "We'll meet again tomorrow.",
+        "latency_seconds": 0.1932
+      },
+      {
+        "id": 6,
+        "category": "General conversation",
+        "source": "आपका दिन शुभ हो।",
+        "reference": "Have a nice day.",
+        "hypothesis": "You're glad.",
+        "latency_seconds": 0.1485
+      },
+      {
+        "id": 7,
+        "category": "General conversation",
+        "source": "मुझे इसके बारे में कोई जानकारी नहीं है।",
+        "reference": "I have no information about this.",
+        "hypothesis": "I don't know about it.",
+        "latency_seconds": 0.2142
+      },
+      {
+        "id": 8,
+        "category": "Daily life",
+        "source": "मैं रोज़ सुबह जल्दी उठता हूँ।",
+        "reference": "I wake up early in the morning every day.",
+        "hypothesis": "I get up early every day.",
+        "latency_seconds": 0.2207
+      },
+      {
+        "id": 9,
+        "category": "Daily life",
+        "source": "हम शाम को पार्क में टहलने जाते हैं।",
+        "reference": "We go for a walk in the park in the evening.",
+        "hypothesis": "We walk in the park in the evening.",
+        "latency_seconds": 0.245
+      },
+      {
+        "id": 10,
+        "category": "Daily life",
+        "source": "मेरी माँ बहुत स्वादिष्ट खाना बनाती हैं।",
+        "reference": "My mother cooks very delicious food.",
+        "hypothesis": "My mom makes a lot of delicious meals.",
+        "latency_seconds": 0.3068
+      },
+      {
+        "id": 11,
+        "category": "Daily life",
+        "source": "बाज़ार से ताज़ी सब्ज़ियाँ ले आओ।",
+        "reference": "Bring fresh vegetables from the market.",
+        "hypothesis": "Bring fresh vegetables from the market.",
+        "latency_seconds": 0.2032
+      },
+      {
+        "id": 12,
+        "category": "Daily life",
+        "source": "आज मौसम बहुत सुहावना है।",
+        "reference": "The weather is very pleasant today.",
+        "hypothesis": "The weather is very beautiful today.",
+        "latency_seconds": 0.1798
+      },
+      {
+        "id": 13,
+        "category": "Daily life",
+        "source": "मुझे गर्म चाय पीना पसंद है।",
+        "reference": "I like to drink hot tea.",
+        "hypothesis": "I like drinking hot tea.",
+        "latency_seconds": 0.1844
+      },
+      {
+        "id": 14,
+        "category": "Daily life",
+        "source": "समय पर सोना स्वास्थ्य के लिए अच्छा है।",
+        "reference": "Sleeping on time is good for health.",
+        "hypothesis": "Gold on time is good for health.",
+        "latency_seconds": 0.2083
+      },
+      {
+        "id": 15,
+        "category": "Education",
+        "source": "पुस्तकालय में कई उपयोगी पुस्तकें उपलब्ध हैं।",
+        "reference": "Many useful books are available in the library.",
+        "hypothesis": "There are many useful books in the library.",
+        "latency_seconds": 0.2401
+      },
+      {
+        "id": 16,
+        "category": "Education",
+        "source": "शिक्षा मनुष्य को आत्मनिर्भर बनाती है।",
+        "reference": "Education makes a person self-reliant.",
+        "hypothesis": "Education makes man secure.",
+        "latency_seconds": 0.1418
+      },
+      {
+        "id": 17,
+        "category": "Education",
+        "source": "छात्र परीक्षा की तैयारी गंभीरता से कर रहे हैं।",
+        "reference": "Students are preparing seriously for the examination.",
+        "hypothesis": "Stu, preparations for the exams are seriously.",
+        "latency_seconds": 0.2558
+      },
+      {
+        "id": 18,
+        "category": "Education",
+        "source": "गणित और विज्ञान महत्वपूर्ण विषय हैं।",
+        "reference": "Mathematics and science are important subjects.",
+        "hypothesis": "Math and science are important subjects.",
+        "latency_seconds": 0.214
+      },
+      {
+        "id": 19,
+        "category": "Education",
+        "source": "शिक्षक कक्षा में नया अध्याय पढ़ा रहे हैं।",
+        "reference": "The teacher is teaching a new chapter in the class.",
+        "hypothesis": "Teacher class is reading new chapters.",
+        "latency_seconds": 0.2078
+      },
+      {
+        "id": 20,
+        "category": "Education",
+        "source": "विद्यार्थियों को प्रतिदिन अध्ययन करना चाहिए।",
+        "reference": "Students should study every day.",
+        "hypothesis": "The students should study every day.",
+        "latency_seconds": 0.2104
+      },
+      {
+        "id": 21,
+        "category": "Education",
+        "source": "कंप्यूटर शिक्षा आज के युग में आवश्यक है।",
+        "reference": "Computer education is essential in today's era.",
+        "hypothesis": "Computer education is necessary in today's age.",
+        "latency_seconds": 0.2436
+      },
+      {
+        "id": 22,
+        "category": "Technology",
+        "source": "कृत्रिम बुद्धिमत्ता भविष्य को बदल रही है।",
+        "reference": "Artificial intelligence is changing the future.",
+        "hypothesis": "Design wisdom is changing the future.",
+        "latency_seconds": 0.2304
+      },
+      {
+        "id": 23,
+        "category": "Technology",
+        "source": "इंटरनेट ने दुनिया को बहुत छोटा बना दिया है।",
+        "reference": "The internet has made the world very small.",
+        "hypothesis": "The Internet has made the world too small.",
+        "latency_seconds": 0.2326
+      },
+      {
+        "id": 24,
+        "category": "Technology",
+        "source": "स्मार्टफ़ोन हमारे दैनिक जीवन का हिस्सा बन गया है।",
+        "reference": "The smartphone has become a part of our daily life.",
+        "hypothesis": "Smartphones have become part of our daily life.",
+        "latency_seconds": 0.2812
+      },
+      {
+        "id": 25,
+        "category": "Technology",
+        "source": "क्लाउड कंप्यूटिंग डेटा भंडारण को आसान बनाती है।",
+        "reference": "Cloud computing makes data storage easy.",
+        "hypothesis": "Clue makes it easier to shake up data storage.",
+        "latency_seconds": 0.3031
+      },
+      {
+        "id": 26,
+        "category": "Technology",
+        "source": "साइबर सुरक्षा डिजिटल युग की बड़ी आवश्यकता है।",
+        "reference": "Cyber security is a major need of the digital age.",
+        "hypothesis": "Social security is a great need for digital age.",
+        "latency_seconds": 0.2762
+      },
+      {
+        "id": 27,
+        "category": "Technology",
+        "source": "सॉफ़्टवेयर विकास के लिए कोडिंग सीखना ज़रूरी है।",
+        "reference": "Learning coding is necessary for software development.",
+        "hypothesis": "We need to learn Colings for software development.",
+        "latency_seconds": 0.2917
+      },
+      {
+        "id": 28,
+        "category": "Technology",
+        "source": "मशीन लर्निंग डेटा से पैटर्न सीखती है।",
+        "reference": "Machine learning learns patterns from data.",
+        "hypothesis": "The machine learns pattern pattern from the Lisian data.",
+        "latency_seconds": 0.3175
+      },
+      {
+        "id": 29,
+        "category": "Robotics",
+        "source": "रोबोट कारखानों में जटिल कार्य करते हैं।",
+        "reference": "Robots perform complex tasks in factories.",
+        "hypothesis": "They do complex things in robotic factories.",
+        "latency_seconds": 0.2798
+      },
+      {
+        "id": 30,
+        "category": "Robotics",
+        "source": "स्वायत्त वाहन सेंसर और कैमरों का उपयोग करते हैं।",
+        "reference": "Autonomous vehicles use sensors and cameras.",
+        "hypothesis": "Sushitti vehicle sensors and cameras.",
+        "latency_seconds": 0.26
+      },
+      {
+        "id": 31,
+        "category": "Robotics",
+        "source": "मानव शरीर की सर्जरी में मेडिकल रोबोट मदद करते हैं।",
+        "reference": "Medical robots help in human body surgery.",
+        "hypothesis": "Medical robots help in the human body surgery.",
+        "latency_seconds": 0.2562
+      },
+      {
+        "id": 32,
+        "category": "Robotics",
+        "source": "रोबोटिक्स इंजीनियरिंग का एक उभरता हुआ क्षेत्र है।",
+        "reference": "Robotics is an emerging field of engineering.",
+        "hypothesis": "There's a rising area of robotic engineering.",
+        "latency_seconds": 0.2837
+      },
+      {
+        "id": 33,
+        "category": "Robotics",
+        "source": "ड्रोन आपातकालीन स्थितियों में बहुत उपयोगी हैं।",
+        "reference": "Drones are very useful in emergency situations.",
+        "hypothesis": "The drones are very useful in emergency situations.",
+        "latency_seconds": 0.2586
+      },
+      {
+        "id": 34,
+        "category": "Robotics",
+        "source": "औद्योगिक रोबोट उत्पादन की गति को बढ़ाते हैं।",
+        "reference": "Industrial robots increase the speed of production.",
+        "hypothesis": "Social robot production increases the speed.",
+        "latency_seconds": 0.203
+      },
+      {
+        "id": 35,
+        "category": "Robotics",
+        "source": "रोबोटिक्स में हार्डवेयर और सॉफ़्टवेयर दोनों का समन्वय होता है।",
+        "reference": "Robotics coordinates both hardware and software.",
+        "hypothesis": "The robotics have both hardware and software coordinated.",
+        "latency_seconds": 0.3403
+      },
+      {
+        "id": 36,
+        "category": "Science",
+        "source": "पृथ्वी सूर्य के चारों ओर चक्कर लगाती है।",
+        "reference": "The Earth revolves around the Sun.",
+        "hypothesis": "The earth revolves around the sun.",
+        "latency_seconds": 0.2332
+      },
+      {
+        "id": 37,
+        "category": "Science",
+        "source": "जल हाइड्रोजन और ऑक्सीजन से मिलकर बनता है।",
+        "reference": "Water is formed of hydrogen and oxygen.",
+        "hypothesis": "The water is composed of hydrogen and oxygen.",
+        "latency_seconds": 0.2344
+      },
+      {
+        "id": 38,
+        "category": "Science",
+        "source": "प्रकाश की गति ब्रह्मांड में सबसे तेज़ है।",
+        "reference": "The speed of light is the fastest in the universe.",
+        "hypothesis": "The speed of light is the fastest in the universe.",
+        "latency_seconds": 0.2797
+      },
+      {
+        "id": 39,
+        "category": "Science",
+        "source": "सौर ऊर्जा एक स्वच्छ और नवीकरणीय स्रोत है।",
+        "reference": "Solar energy is a clean and renewable source.",
+        "hypothesis": "Solar energy is a clean andizing source.",
+        "latency_seconds": 0.2403
+      },
+      {
+        "id": 40,
+        "category": "Science",
+        "source": "गुरुत्वाकर्षण बल वस्तुओं को नीचे खींचता है।",
+        "reference": "The gravitational force pulls objects downward.",
+        "hypothesis": "The gravity draws things down.",
+        "latency_seconds": 0.2123
+      },
+      {
+        "id": 41,
+        "category": "Science",
+        "source": "पेड़-पौधे प्रकाश संश्लेषण द्वारा भोजन बनाते हैं।",
+        "reference": "Plants make food through photosynthesis.",
+        "hypothesis": "Trees make food by means of a hypnotism.",
+        "latency_seconds": 0.3422
+      },
+      {
+        "id": 42,
+        "category": "Science",
+        "source": "पर्यावरण संरक्षण सभी की ज़िम्मेदारी है।",
+        "reference": "Environmental protection is everyone's responsibility.",
+        "hypothesis": "Environment protection is the responsibility of everyone.",
+        "latency_seconds": 0.2026
+      },
+      {
+        "id": 43,
+        "category": "Travel",
+        "source": "ट्रेन समय पर स्टेशन पहुँच गई।",
+        "reference": "The train reached the station on time.",
+        "hypothesis": "The train arrived at the station on time.",
+        "latency_seconds": 0.2381
+      },
+      {
+        "id": 44,
+        "category": "Travel",
+        "source": "भारत में कई ऐतिहासिक और सुंदर स्थान हैं।",
+        "reference": "There are many historical and beautiful places in India.",
+        "hypothesis": "There are many historical and beautiful places in India.",
+        "latency_seconds": 0.2602
+      },
+      {
+        "id": 45,
+        "category": "Travel",
+        "source": "यात्रा से हमें नई संस्कृतियों के बारे में जानने को मिलता है।",
+        "reference": "Travel allows us to learn about new cultures.",
+        "hypothesis": "The journey gives us to know about new cultures.",
+        "latency_seconds": 0.2606
+      },
+      {
+        "id": 46,
+        "category": "Travel",
+        "source": "कृपया मुझे हवाई अड्डे का रास्ता बताइए।",
+        "reference": "Please tell me the way to the airport.",
+        "hypothesis": "Please tell me the airport way.",
+        "latency_seconds": 0.1927
+      },
+      {
+        "id": 47,
+        "category": "Travel",
+        "source": "होटल का कमरा बहुत साफ़ और आरामदायक था।",
+        "reference": "The hotel room was very clean and comfortable.",
+        "hypothesis": "The hotel room was very clean and comfortable.",
+        "latency_seconds": 0.2384
+      },
+      {
+        "id": 48,
+        "category": "Travel",
+        "source": "हमें अपनी यात्रा से पहले टिकट बुक कर लेना चाहिए।",
+        "reference": "We should book tickets before our journey.",
+        "hypothesis": "We should book tickets before our trip.",
+        "latency_seconds": 0.2137
+      },
+      {
+        "id": 49,
+        "category": "Common questions",
+        "source": "क्या आप अंग्रेज़ी बोल सकते हैं?",
+        "reference": "Can you speak English?",
+        "hypothesis": "Can you speak English?",
+        "latency_seconds": 0.143
+      },
+      {
+        "id": 50,
+        "category": "Common questions",
+        "source": "निकटतम बस स्टैंड कहाँ है?",
+        "reference": "Where is the nearest bus stand?",
+        "hypothesis": "Where's the closest bus stand?",
+        "latency_seconds": 0.2073
+      },
+      {
+        "id": 51,
+        "category": "Common questions",
+        "source": "यह वस्तु कितने रुपये की है?",
+        "reference": "How much does this item cost?",
+        "hypothesis": "How much money is this object?",
+        "latency_seconds": 0.2247
+      },
+      {
+        "id": 52,
+        "category": "Common questions",
+        "source": "आप यहाँ कितने समय से रह रहे हैं?",
+        "reference": "How long have you been living here?",
+        "hypothesis": "How long have you been here?",
+        "latency_seconds": 0.1909
+      },
+      {
+        "id": 53,
+        "category": "Common questions",
+        "source": "क्या आप इस पते पर जाने में मेरी मदद कर सकते हैं?",
+        "reference": "Can you help me get to this address?",
+        "hypothesis": "Can you help me to go to this address?",
+        "latency_seconds": 0.2609
+      },
+      {
+        "id": 54,
+        "category": "Common questions",
+        "source": "आज की ताज़ा ख़बर क्या है?",
+        "reference": "What is the latest news of today?",
+        "hypothesis": "What is the latest news today?",
+        "latency_seconds": 0.1936
+      }
+    ]
+  },
+  "english_to_hindi": {
+    "bleu_score": 21.46,
+    "chrf_score": 51.52,
+    "average_latency_seconds": 0.2466,
+    "total_inference_time_seconds": 13.31,
+    "category_breakdown": {
+      "General conversation": {
+        "count": 7,
+        "bleu": 18.76,
+        "chrf": 51.24
+      },
+      "Daily life": {
+        "count": 7,
+        "bleu": 26.31,
+        "chrf": 57.6
+      },
+      "Education": {
+        "count": 7,
+        "bleu": 12.24,
+        "chrf": 58.7
+      },
+      "Technology": {
+        "count": 7,
+        "bleu": 18.6,
+        "chrf": 44.54
+      },
+      "Robotics": {
+        "count": 7,
+        "bleu": 11.74,
+        "chrf": 37.5
+      },
+      "Science": {
+        "count": 7,
+        "bleu": 17.84,
+        "chrf": 53.21
+      },
+      "Travel": {
+        "count": 6,
+        "bleu": 35.02,
+        "chrf": 61.6
+      },
+      "Common questions": {
+        "count": 6,
+        "bleu": 29.36,
+        "chrf": 52.06
+      }
+    },
+    "samples": [
+      {
+        "id": 1,
+        "category": "General conversation",
+        "source": "Hello, how are you today?",
+        "reference": "नमस्ते, आप आज कैसे हैं?",
+        "hypothesis": "हैलो, तुम आज कैसे हो?",
+        "latency_seconds": 0.2066
+      },
+      {
+        "id": 2,
+        "category": "General conversation",
+        "source": "It was very nice to meet you.",
+        "reference": "आपसे मिलकर बहुत खुशी हुई।",
+        "hypothesis": "यह आप से मिलकर बहुत अच्छा था.",
+        "latency_seconds": 0.2149
+      },
+      {
+        "id": 3,
+        "category": "General conversation",
+        "source": "Please help me.",
+        "reference": "कृपया मेरी सहायता करें।",
+        "hypothesis": "कृपया मेरी मदद करो.",
+        "latency_seconds": 0.1471
+      },
+      {
+        "id": 4,
+        "category": "General conversation",
+        "source": "Thank you very much.",
+        "reference": "आपका बहुत-बहुत धन्यवाद।",
+        "hypothesis": "बहुत बहुत धन्यवाद.",
+        "latency_seconds": 0.1315
+      },
+      {
+        "id": 5,
+        "category": "General conversation",
+        "source": "We will meet again tomorrow.",
+        "reference": "हम कल फिर मिलेंगे।",
+        "hypothesis": "हम कल फिर मिलेंगे.",
+        "latency_seconds": 0.1709
+      },
+      {
+        "id": 6,
+        "category": "General conversation",
+        "source": "Have a nice day.",
+        "reference": "आपका दिन शुभ हो।",
+        "hypothesis": "एक अच्छा दिन है.",
+        "latency_seconds": 0.1438
+      },
+      {
+        "id": 7,
+        "category": "General conversation",
+        "source": "I have no information about this.",
+        "reference": "मुझे इसके बारे में कोई जानकारी नहीं है।",
+        "hypothesis": "मैं इस बारे में कोई जानकारी नहीं है.",
+        "latency_seconds": 0.2612
+      },
+      {
+        "id": 8,
+        "category": "Daily life",
+        "source": "I wake up early in the morning every day.",
+        "reference": "मैं रोज़ सुबह जल्दी उठता हूँ।",
+        "hypothesis": "मैं सुबह हर दिन जल्दी उठ जाता हूँ.",
+        "latency_seconds": 0.2391
+      },
+      {
+        "id": 9,
+        "category": "Daily life",
+        "source": "We go for a walk in the park in the evening.",
+        "reference": "हम शाम को पार्क में टहलने जाते हैं।",
+        "hypothesis": "हम शाम को पार्क में सैर के लिए जाना.",
+        "latency_seconds": 0.2754
+      },
+      {
+        "id": 10,
+        "category": "Daily life",
+        "source": "My mother cooks very delicious food.",
+        "reference": "मेरी माँ बहुत स्वादिष्ट खाना बनाती हैं।",
+        "hypothesis": "मेरी माँ बहुत स्वादिष्ट भोजन बनाती है.",
+        "latency_seconds": 0.2312
+      },
+      {
+        "id": 11,
+        "category": "Daily life",
+        "source": "Bring fresh vegetables from the market.",
+        "reference": "बाज़ार से ताज़ी सब्ज़ियाँ ले आओ।",
+        "hypothesis": "बाजार से ताजा सब्ज़ियाँ लाओ.",
+        "latency_seconds": 0.1747
+      },
+      {
+        "id": 12,
+        "category": "Daily life",
+        "source": "The weather is very pleasant today.",
+        "reference": "आज मौसम बहुत सुहावना है।",
+        "hypothesis": "मौसम आज बहुत सुखद है.",
+        "latency_seconds": 0.168
+      },
+      {
+        "id": 13,
+        "category": "Daily life",
+        "source": "I like to drink hot tea.",
+        "reference": "मुझे गर्म चाय पीना पसंद है।",
+        "hypothesis": "मैं गर्म चाय पीना पसंद है.",
+        "latency_seconds": 0.2151
+      },
+      {
+        "id": 14,
+        "category": "Daily life",
+        "source": "Sleeping on time is good for health.",
+        "reference": "समय पर सोना स्वास्थ्य के लिए अच्छा है।",
+        "hypothesis": "सो समय पर स्वास्थ्य के लिए अच्छा है ।",
+        "latency_seconds": 0.2389
+      },
+      {
+        "id": 15,
+        "category": "Education",
+        "source": "Many useful books are available in the library.",
+        "reference": "पुस्तकालय में कई उपयोगी पुस्तकें उपलब्ध हैं।",
+        "hypothesis": "पुस्तकालय में अनेक उपयोगी पुस्तकें उपलब्ध हैं ।",
+        "latency_seconds": 0.2209
+      },
+      {
+        "id": 16,
+        "category": "Education",
+        "source": "Education makes a person self-reliant.",
+        "reference": "शिक्षा मनुष्य को आत्मनिर्भर बनाती है।",
+        "hypothesis": "शिक्षा एक व्यक्‍ति को आत्मीय बना देती है ।",
+        "latency_seconds": 0.4073
+      },
+      {
+        "id": 17,
+        "category": "Education",
+        "source": "Students are preparing seriously for the examination.",
+        "reference": "छात्र परीक्षा की तैयारी गंभीरता से कर रहे हैं।",
+        "hypothesis": "विद्यार्थी जाँच के लिए गंभीरता से तैयारी कर रहे हैं ।",
+        "latency_seconds": 0.3202
+      },
+      {
+        "id": 18,
+        "category": "Education",
+        "source": "Mathematics and science are important subjects.",
+        "reference": "गणित और विज्ञान महत्वपूर्ण विषय हैं।",
+        "hypothesis": "गणित और विज्ञान महत्त्वपूर्ण विषय हैं ।",
+        "latency_seconds": 0.21
+      },
+      {
+        "id": 19,
+        "category": "Education",
+        "source": "The teacher is teaching a new chapter in the class.",
+        "reference": "शिक्षक कक्षा में नया अध्याय पढ़ा रहे हैं।",
+        "hypothesis": "शिक्षक वर्ग में एक नया अध्याय सिखा रहा है ।",
+        "latency_seconds": 0.2933
+      },
+      {
+        "id": 20,
+        "category": "Education",
+        "source": "Students should study every day.",
+        "reference": "विद्यार्थियों को प्रतिदिन अध्ययन करना चाहिए।",
+        "hypothesis": "विद्यार्थियों को हर दिन अध्ययन करना चाहिए ।",
+        "latency_seconds": 0.219
+      },
+      {
+        "id": 21,
+        "category": "Education",
+        "source": "Computer education is essential in today's era.",
+        "reference": "कंप्यूटर शिक्षा आज के युग में आवश्यक है।",
+        "hypothesis": "आज के युग में कम्प्यूटर शिक्षा अनिवार्य है.",
+        "latency_seconds": 0.2421
+      },
+      {
+        "id": 22,
+        "category": "Technology",
+        "source": "Artificial intelligence is changing the future.",
+        "reference": "कृत्रिम बुद्धिमत्ता भविष्य को बदल रही है।",
+        "hypothesis": "कलापूर्ण बुद्धि भविष्य बदल रहा है।",
+        "latency_seconds": 0.2203
+      },
+      {
+        "id": 23,
+        "category": "Technology",
+        "source": "The internet has made the world very small.",
+        "reference": "इंटरनेट ने दुनिया को बहुत छोटा बना दिया है।",
+        "hypothesis": "इंटरनेट ने दुनिया बहुत छोटा कर दिया है.",
+        "latency_seconds": 0.2682
+      },
+      {
+        "id": 24,
+        "category": "Technology",
+        "source": "The smartphone has become a part of our daily life.",
+        "reference": "स्मार्टफ़ोन हमारे दैनिक जीवन का हिस्सा बन गया है।",
+        "hypothesis": "स्मार्टफोन हमारे दैनिक जीवन का एक हिस्सा बन गया है।",
+        "latency_seconds": 0.3302
+      },
+      {
+        "id": 25,
+        "category": "Technology",
+        "source": "Cloud computing makes data storage easy.",
+        "reference": "क्लाउड कंप्यूटिंग डेटा भंडारण को आसान बनाती है।",
+        "hypothesis": "बादल बंद करना डेटा भंडार आसान बनाता है.",
+        "latency_seconds": 0.2997
+      },
+      {
+        "id": 26,
+        "category": "Technology",
+        "source": "Cyber security is a major need of the digital age.",
+        "reference": "साइबर सुरक्षा डिजिटल युग की बड़ी आवश्यकता है।",
+        "hypothesis": "सी., अमरीका",
+        "latency_seconds": 0.1293
+      },
+      {
+        "id": 27,
+        "category": "Technology",
+        "source": "Learning coding is necessary for software development.",
+        "reference": "सॉफ़्टवेयर विकास के लिए कोडिंग सीखना ज़रूरी है।",
+        "hypothesis": "सॉफ्टवेयर विकास के लिए पढ़ना आवश्‍यक है ।",
+        "latency_seconds": 0.2701
+      },
+      {
+        "id": 28,
+        "category": "Technology",
+        "source": "Machine learning learns patterns from data.",
+        "reference": "मशीन लर्निंग डेटा से पैटर्न सीखती है।",
+        "hypothesis": "मशीन सीखने के लिए डेटा से पैटर्न सीखना.",
+        "latency_seconds": 0.2667
+      },
+      {
+        "id": 29,
+        "category": "Robotics",
+        "source": "Robots perform complex tasks in factories.",
+        "reference": "रोबोट कारखानों में जटिल कार्य करते हैं।",
+        "hypothesis": "फ़िक्स में रोबॉट्स जटिल कार्य.",
+        "latency_seconds": 0.1908
+      },
+      {
+        "id": 30,
+        "category": "Robotics",
+        "source": "Autonomous vehicles use sensors and cameras.",
+        "reference": "स्वायत्त वाहन सेंसर और कैमरों का उपयोग करते हैं।",
+        "hypothesis": "एक वाहन सेंसरों और कैमरे का उपयोग करता है.",
+        "latency_seconds": 0.2849
+      },
+      {
+        "id": 31,
+        "category": "Robotics",
+        "source": "Medical robots help in human body surgery.",
+        "reference": "मानव शरीर की सर्जरी में मेडिकल रोबोट मदद करते हैं।",
+        "hypothesis": "चिकित्सा रोबोट, इंसान के शरीर के सर्जरी में मदद करते हैं ।",
+        "latency_seconds": 0.3536
+      },
+      {
+        "id": 32,
+        "category": "Robotics",
+        "source": "Robotics is an emerging field of engineering.",
+        "reference": "रोबोटिक्स इंजीनियरिंग का एक उभरता हुआ क्षेत्र है।",
+        "hypothesis": "बस्ती की बनावट की शुरूआत हुई ।",
+        "latency_seconds": 0.1913
+      },
+      {
+        "id": 33,
+        "category": "Robotics",
+        "source": "Drones are very useful in emergency situations.",
+        "reference": "ड्रोन आपातकालीन स्थितियों में बहुत उपयोगी हैं।",
+        "hypothesis": "डॉक्टर संकट की घड़ी में बहुत काम करते हैं ।",
+        "latency_seconds": 0.2556
+      },
+      {
+        "id": 34,
+        "category": "Robotics",
+        "source": "Industrial robots increase the speed of production.",
+        "reference": "औद्योगिक रोबोट उत्पादन की गति को बढ़ाते हैं।",
+        "hypothesis": "इंडस्ट्रीयल रोबोट उत्पादन की गति को बढ़ाता है.",
+        "latency_seconds": 0.2787
+      },
+      {
+        "id": 35,
+        "category": "Robotics",
+        "source": "Robotics coordinates both hardware and software.",
+        "reference": "रोबोटिक्स में हार्डवेयर और सॉफ़्टवेयर दोनों का समन्वय होता है।",
+        "hypothesis": "रोबॉटics निर्देशांक दोनों हार्डवेयर और सॉफ्टवेयर दोनों.",
+        "latency_seconds": 0.2435
+      },
+      {
+        "id": 36,
+        "category": "Science",
+        "source": "The Earth revolves around the Sun.",
+        "reference": "पृथ्वी सूर्य के चारों ओर चक्कर लगाती है।",
+        "hypothesis": "पृथ्वी सूरज के चारों ओर घूमती है ।",
+        "latency_seconds": 0.2399
+      },
+      {
+        "id": 37,
+        "category": "Science",
+        "source": "Water is formed of hydrogen and oxygen.",
+        "reference": "जल हाइड्रोजन और ऑक्सीजन से मिलकर बनता है।",
+        "hypothesis": "पानी ऑक्सीजन और ऑक्सीजन से बनता है ।",
+        "latency_seconds": 0.2388
+      },
+      {
+        "id": 38,
+        "category": "Science",
+        "source": "The speed of light is the fastest in the universe.",
+        "reference": "प्रकाश की गति ब्रह्मांड में सबसे तेज़ है।",
+        "hypothesis": "प्रकाश की गति विश्‍वमंडल में सबसे तेज़ है ।",
+        "latency_seconds": 0.3067
+      },
+      {
+        "id": 39,
+        "category": "Science",
+        "source": "Solar energy is a clean and renewable source.",
+        "reference": "सौर ऊर्जा एक स्वच्छ और नवीकरणीय स्रोत है।",
+        "hypothesis": "सौर ऊर्जा एक साफ और ताज़ा स्रोत है.",
+        "latency_seconds": 0.2508
+      },
+      {
+        "id": 40,
+        "category": "Science",
+        "source": "The gravitational force pulls objects downward.",
+        "reference": "गुरुत्वाकर्षण बल वस्तुओं को नीचे खींचता है।",
+        "hypothesis": "गुरुत्वाकर्षण बल वस्तुओं को नीचे खींच लेता है.",
+        "latency_seconds": 0.237
+      },
+      {
+        "id": 41,
+        "category": "Science",
+        "source": "Plants make food through photosynthesis.",
+        "reference": "पेड़-पौधे प्रकाश संश्लेषण द्वारा भोजन बनाते हैं।",
+        "hypothesis": "पौधे प्रकाश - संश्‍लेषण के ज़रिए भोजन करते हैं ।",
+        "latency_seconds": 0.3109
+      },
+      {
+        "id": 42,
+        "category": "Science",
+        "source": "Environmental protection is everyone's responsibility.",
+        "reference": "पर्यावरण संरक्षण सभी की ज़िम्मेदारी है।",
+        "hypothesis": "पर्यावरण सुरक्षा हर किसी की जिम्मेदारी है.",
+        "latency_seconds": 0.2653
+      },
+      {
+        "id": 43,
+        "category": "Travel",
+        "source": "The train reached the station on time.",
+        "reference": "ट्रेन समय पर स्टेशन पहुँच गई।",
+        "hypothesis": "ट्रेन समय पर स्टेशन तक पहुँच गयी ।",
+        "latency_seconds": 0.2189
+      },
+      {
+        "id": 44,
+        "category": "Travel",
+        "source": "There are many historical and beautiful places in India.",
+        "reference": "भारत में कई ऐतिहासिक और सुंदर स्थान हैं।",
+        "hypothesis": "भारत में अनेक ऐतिहासिक और सुन्दर स्थान हैं ।",
+        "latency_seconds": 0.2481
+      },
+      {
+        "id": 45,
+        "category": "Travel",
+        "source": "Travel allows us to learn about new cultures.",
+        "reference": "यात्रा से हमें नई संस्कृतियों के बारे में जानने को मिलता है।",
+        "hypothesis": "सफर करने से हम नयी संस्कृति के बारे में सीख पाते हैं ।",
+        "latency_seconds": 0.3779
+      },
+      {
+        "id": 46,
+        "category": "Travel",
+        "source": "Please tell me the way to the airport.",
+        "reference": "कृपया मुझे हवाई अड्डे का रास्ता बताइए।",
+        "hypothesis": "मुझे हवाई अड्डे का रास्ता बताओ.",
+        "latency_seconds": 0.2106
+      },
+      {
+        "id": 47,
+        "category": "Travel",
+        "source": "The hotel room was very clean and comfortable.",
+        "reference": "होटल का कमरा बहुत साफ़ और आरामदायक था।",
+        "hypothesis": "होटल का कमरा बहुत साफ़ और आरामदायक था ।",
+        "latency_seconds": 0.2944
+      },
+      {
+        "id": 48,
+        "category": "Travel",
+        "source": "We should book tickets before our journey.",
+        "reference": "हमें अपनी यात्रा से पहले टिकट बुक कर लेना चाहिए।",
+        "hypothesis": "हम अपनी यात्रा से पहले पुस्तक टिकट चाहिए.",
+        "latency_seconds": 0.2713
+      },
+      {
+        "id": 49,
+        "category": "Common questions",
+        "source": "Can you speak English?",
+        "reference": "क्या आप अंग्रेज़ी बोल सकते हैं?",
+        "hypothesis": "क्या आप अंग्रेज़ी बोल सकते हैं?",
+        "latency_seconds": 0.1951
+      },
+      {
+        "id": 50,
+        "category": "Common questions",
+        "source": "Where is the nearest bus stand?",
+        "reference": "निकटतम बस स्टैंड कहाँ है?",
+        "hypothesis": "निकट बस कहाँ खड़ी है?",
+        "latency_seconds": 0.2006
+      },
+      {
+        "id": 51,
+        "category": "Common questions",
+        "source": "How much does this item cost?",
+        "reference": "यह वस्तु कितने रुपये की है?",
+        "hypothesis": "यह वस्तु कितना खर्च करती है?",
+        "latency_seconds": 0.3211
+      },
+      {
+        "id": 52,
+        "category": "Common questions",
+        "source": "How long have you been living here?",
+        "reference": "आप यहाँ कितने समय से रह रहे हैं?",
+        "hypothesis": "आप यहाँ कब तक रह गया है?",
+        "latency_seconds": 0.2418
+      },
+      {
+        "id": 53,
+        "category": "Common questions",
+        "source": "Can you help me get to this address?",
+        "reference": "क्या आप इस पते पर जाने में मेरी मदद कर सकते हैं?",
+        "hypothesis": "क्या तुम मुझे इस पते पर पहुँचने में मदद कर सकते हो?",
+        "latency_seconds": 0.3295
+      },
+      {
+        "id": 54,
+        "category": "Common questions",
+        "source": "What is the latest news of today?",
+        "reference": "आज की ताज़ा ख़बर क्या है?",
+        "hypothesis": "आज की सबसे नयी खबर क्या है?",
+        "latency_seconds": 0.2417
+      }
+    ]
+  }
+}

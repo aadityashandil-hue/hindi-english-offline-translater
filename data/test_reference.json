@@ -1,0 +1,327 @@
+[
+  {
+    "id": 1,
+    "category": "General conversation",
+    "hindi": "नमस्ते, आप आज कैसे हैं?",
+    "english": "Hello, how are you today?"
+  },
+  {
+    "id": 2,
+    "category": "General conversation",
+    "hindi": "आपसे मिलकर बहुत खुशी हुई।",
+    "english": "It was very nice to meet you."
+  },
+  {
+    "id": 3,
+    "category": "General conversation",
+    "hindi": "कृपया मेरी सहायता करें।",
+    "english": "Please help me."
+  },
+  {
+    "id": 4,
+    "category": "General conversation",
+    "hindi": "आपका बहुत-बहुत धन्यवाद।",
+    "english": "Thank you very much."
+  },
+  {
+    "id": 5,
+    "category": "General conversation",
+    "hindi": "हम कल फिर मिलेंगे।",
+    "english": "We will meet again tomorrow."
+  },
+  {
+    "id": 6,
+    "category": "General conversation",
+    "hindi": "आपका दिन शुभ हो।",
+    "english": "Have a nice day."
+  },
+  {
+    "id": 7,
+    "category": "General conversation",
+    "hindi": "मुझे इसके बारे में कोई जानकारी नहीं है।",
+    "english": "I have no information about this."
+  },
+  {
+    "id": 8,
+    "category": "Daily life",
+    "hindi": "मैं रोज़ सुबह जल्दी उठता हूँ।",
+    "english": "I wake up early in the morning every day."
+  },
+  {
+    "id": 9,
+    "category": "Daily life",
+    "hindi": "हम शाम को पार्क में टहलने जाते हैं।",
+    "english": "We go for a walk in the park in the evening."
+  },
+  {
+    "id": 10,
+    "category": "Daily life",
+    "hindi": "मेरी माँ बहुत स्वादिष्ट खाना बनाती हैं।",
+    "english": "My mother cooks very delicious food."
+  },
+  {
+    "id": 11,
+    "category": "Daily life",
+    "hindi": "बाज़ार से ताज़ी सब्ज़ियाँ ले आओ।",
+    "english": "Bring fresh vegetables from the market."
+  },
+  {
+    "id": 12,
+    "category": "Daily life",
+    "hindi": "आज मौसम बहुत सुहावना है।",
+    "english": "The weather is very pleasant today."
+  },
+  {
+    "id": 13,
+    "category": "Daily life",
+    "hindi": "मुझे गर्म चाय पीना पसंद है।",
+    "english": "I like to drink hot tea."
+  },
+  {
+    "id": 14,
+    "category": "Daily life",
+    "hindi": "समय पर सोना स्वास्थ्य के लिए अच्छा है।",
+    "english": "Sleeping on time is good for health."
+  },
+  {
+    "id": 15,
+    "category": "Education",
+    "hindi": "पुस्तकालय में कई उपयोगी पुस्तकें उपलब्ध हैं।",
+    "english": "Many useful books are available in the library."
+  },
+  {
+    "id": 16,
+    "category": "Education",
+    "hindi": "शिक्षा मनुष्य को आत्मनिर्भर बनाती है।",
+    "english": "Education makes a person self-reliant."
+  },
+  {
+    "id": 17,
+    "category": "Education",
+    "hindi": "छात्र परीक्षा की तैयारी गंभीरता से कर रहे हैं।",
+    "english": "Students are preparing seriously for the examination."
+  },
+  {
+    "id": 18,
+    "category": "Education",
+    "hindi": "गणित और विज्ञान महत्वपूर्ण विषय हैं।",
+    "english": "Mathematics and science are important subjects."
+  },
+  {
+    "id": 19,
+    "category": "Education",
+    "hindi": "शिक्षक कक्षा में नया अध्याय पढ़ा रहे हैं।",
+    "english": "The teacher is teaching a new chapter in the class."
+  },
+  {
+    "id": 20,
+    "category": "Education",
+    "hindi": "विद्यार्थियों को प्रतिदिन अध्ययन करना चाहिए।",
+    "english": "Students should study every day."
+  },
+  {
+    "id": 21,
+    "category": "Education",
+    "hindi": "कंप्यूटर शिक्षा आज के युग में आवश्यक है।",
+    "english": "Computer education is essential in today's era."
+  },
+  {
+    "id": 22,
+    "category": "Technology",
+    "hindi": "कृत्रिम बुद्धिमत्ता भविष्य को बदल रही है।",
+    "english": "Artificial intelligence is changing the future."
+  },
+  {
+    "id": 23,
+    "category": "Technology",
+    "hindi": "इंटरनेट ने दुनिया को बहुत छोटा बना दिया है।",
+    "english": "The internet has made the world very small."
+  },
+  {
+    "id": 24,
+    "category": "Technology",
+    "hindi": "स्मार्टफ़ोन हमारे दैनिक जीवन का हिस्सा बन गया है।",
+    "english": "The smartphone has become a part of our daily life."
+  },
+  {
+    "id": 25,
+    "category": "Technology",
+    "hindi": "क्लाउड कंप्यूटिंग डेटा भंडारण को आसान बनाती है।",
+    "english": "Cloud computing makes data storage easy."
+  },
+  {
+    "id": 26,
+    "category": "Technology",
+    "hindi": "साइबर सुरक्षा डिजिटल युग की बड़ी आवश्यकता है।",
+    "english": "Cyber security is a major need of the digital age."
+  },
+  {
+    "id": 27,
+    "category": "Technology",
+    "hindi": "सॉफ़्टवेयर विकास के लिए कोडिंग सीखना ज़रूरी है।",
+    "english": "Learning coding is necessary for software development."
+  },
+  {
+    "id": 28,
+    "category": "Technology",
+    "hindi": "मशीन लर्निंग डेटा से पैटर्न सीखती है।",
+    "english": "Machine learning learns patterns from data."
+  },
+  {
+    "id": 29,
+    "category": "Robotics",
+    "hindi": "रोबोट कारखानों में जटिल कार्य करते हैं।",
+    "english": "Robots perform complex tasks in factories."
+  },
+  {
+    "id": 30,
+    "category": "Robotics",
+    "hindi": "स्वायत्त वाहन सेंसर और कैमरों का उपयोग करते हैं।",
+    "english": "Autonomous vehicles use sensors and cameras."
+  },
+  {
+    "id": 31,
+    "category": "Robotics",
+    "hindi": "मानव शरीर की सर्जरी में मेडिकल रोबोट मदद करते हैं।",
+    "english": "Medical robots help in human body surgery."
+  },
+  {
+    "id": 32,
+    "category": "Robotics",
+    "hindi": "रोबोटिक्स इंजीनियरिंग का एक उभरता हुआ क्षेत्र है।",
+    "english": "Robotics is an emerging field of engineering."
+  },
+  {
+    "id": 33,
+    "category": "Robotics",
+    "hindi": "ड्रोन आपातकालीन स्थितियों में बहुत उपयोगी हैं।",
+    "english": "Drones are very useful in emergency situations."
+  },
+  {
+    "id": 34,
+    "category": "Robotics",
+    "hindi": "औद्योगिक रोबोट उत्पादन की गति को बढ़ाते हैं।",
+    "english": "Industrial robots increase the speed of production."
+  },
+  {
+    "id": 35,
+    "category": "Robotics",
+    "hindi": "रोबोटिक्स में हार्डवेयर और सॉफ़्टवेयर दोनों का समन्वय होता है।",
+    "english": "Robotics coordinates both hardware and software."
+  },
+  {
+    "id": 36,
+    "category": "Science",
+    "hindi": "पृथ्वी सूर्य के चारों ओर चक्कर लगाती है।",
+    "english": "The Earth revolves around the Sun."
+  },
+  {
+    "id": 37,
+    "category": "Science",
+    "hindi": "जल हाइड्रोजन और ऑक्सीजन से मिलकर बनता है।",
+    "english": "Water is formed of hydrogen and oxygen."
+  },
+  {
+    "id": 38,
+    "category": "Science",
+    "hindi": "प्रकाश की गति ब्रह्मांड में सबसे तेज़ है।",
+    "english": "The speed of light is the fastest in the universe."
+  },
+  {
+    "id": 39,
+    "category": "Science",
+    "hindi": "सौर ऊर्जा एक स्वच्छ और नवीकरणीय स्रोत है।",
+    "english": "Solar energy is a clean and renewable source."
+  },
+  {
+    "id": 40,
+    "category": "Science",
+    "hindi": "गुरुत्वाकर्षण बल वस्तुओं को नीचे खींचता है।",
+    "english": "The gravitational force pulls objects downward."
+  },
+  {
+    "id": 41,
+    "category": "Science",
+    "hindi": "पेड़-पौधे प्रकाश संश्लेषण द्वारा भोजन बनाते हैं।",
+    "english": "Plants make food through photosynthesis."
+  },
+  {
+    "id": 42,
+    "category": "Science",
+    "hindi": "पर्यावरण संरक्षण सभी की ज़िम्मेदारी है।",
+    "english": "Environmental protection is everyone's responsibility."
+  },
+  {
+    "id": 43,
+    "category": "Travel",
+    "hindi": "ट्रेन समय पर स्टेशन पहुँच गई।",
+    "english": "The train reached the station on time."
+  },
+  {
+    "id": 44,
+    "category": "Travel",
+    "hindi": "भारत में कई ऐतिहासिक और सुंदर स्थान हैं।",
+    "english": "There are many historical and beautiful places in India."
+  },
+  {
+    "id": 45,
+    "category": "Travel",
+    "hindi": "यात्रा से हमें नई संस्कृतियों के बारे में जानने को मिलता है।",
+    "english": "Travel allows us to learn about new cultures."
+  },
+  {
+    "id": 46,
+    "category": "Travel",
+    "hindi": "कृपया मुझे हवाई अड्डे का रास्ता बताइए।",
+    "english": "Please tell me the way to the airport."
+  },
+  {
+    "id": 47,
+    "category": "Travel",
+    "hindi": "होटल का कमरा बहुत साफ़ और आरामदायक था।",
+    "english": "The hotel room was very clean and comfortable."
+  },
+  {
+    "id": 48,
+    "category": "Travel",
+    "hindi": "हमें अपनी यात्रा से पहले टिकट बुक कर लेना चाहिए।",
+    "english": "We should book tickets before our journey."
+  },
+  {
+    "id": 49,
+    "category": "Common questions",
+    "hindi": "क्या आप अंग्रेज़ी बोल सकते हैं?",
+    "english": "Can you speak English?"
+  },
+  {
+    "id": 50,
+    "category": "Common questions",
+    "hindi": "निकटतम बस स्टैंड कहाँ है?",
+    "english": "Where is the nearest bus stand?"
+  },
+  {
+    "id": 51,
+    "category": "Common questions",
+    "hindi": "यह वस्तु कितने रुपये की है?",
+    "english": "How much does this item cost?"
+  },
+  {
+    "id": 52,
+    "category": "Common questions",
+    "hindi": "आप यहाँ कितने समय से रह रहे हैं?",
+    "english": "How long have you been living here?"
+  },
+  {
+    "id": 53,
+    "category": "Common questions",
+    "hindi": "क्या आप इस पते पर जाने में मेरी मदद कर सकते हैं?",
+    "english": "Can you help me get to this address?"
+  },
+  {
+    "id": 54,
+    "category": "Common questions",
+    "hindi": "आज की ताज़ा ख़बर क्या है?",
+    "english": "What is the latest news of today?"
+  }
+]
+

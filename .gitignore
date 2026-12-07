@@ -1,0 +1,10 @@
+models/
+dist/
+build/
+venv/
+.venv/
+__pycache__/
+_pycache_/
+*.pyc
+.pytest_cache/
+*.bak
